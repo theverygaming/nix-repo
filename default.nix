@@ -49,4 +49,6 @@ rec {
   };
 
   splat = pkgs.callPackage ./pkgs/splat { };
+
+  minivmac = pkgs.callPackage ./pkgs/minivmac { };
 }
